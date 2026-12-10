@@ -2,7 +2,7 @@
 
 ชื่อ-สกุล:ทักษ์ดนัย นิยมทรัพย์
 รหัสนักศึกษา: 67122382
-ลิงก์ repo: 
+ลิงก์ repo: https://github.com/premmybabyloveyou/Coe67-332/tree/main/lab03_register
 
 ## Q1 · Requirement → โค้ด
 เลือก AC หนึ่งข้อจาก AC3–AC5 ชี้บรรทัดใน `validators.dart` ที่ทำให้ผ่าน และบอกว่า test ใด (ชื่อ test หรือแถวในตาราง) ตรวจ AC นั้น ถ้า requirement เปลี่ยนเป็น “รหัส 8 หลักพอดี” ต้องแก้ตรงไหน?
@@ -65,7 +65,7 @@ Ans:ใช้ ครับ เป็น gemimi ครับ ใช้เพื�
 
 Name:Takdanai Niyomsap
 Student ID: 67122382
-Repo link: 
+Repo link: https://github.com/premmybabyloveyou/Coe67-332/tree/main/lab03_register
 
 ## Q1 · Requirement → code
 Pick one of AC3–AC5. Point at the line in `validators.dart` that satisfies it, and say which test (test name or table row) checks it. If the requirement became “exactly 8 digits”, what would you change?
