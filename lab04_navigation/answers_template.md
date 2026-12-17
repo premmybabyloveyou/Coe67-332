@@ -2,7 +2,7 @@
 
 ชื่อ-สกุล: ทักษ์ดนัย นิยมทรัพย์
 รหัสนักศึกษา: 67122382
-ลิงก์ repo: 
+ลิงก์ repo: https://github.com/premmybabyloveyou/Coe67-332/tree/main/lab04_navigation
 
 ## Q1 · Story สู่โค้ด
 แต่ละหน้าจอและลูกศร ตอบ story ข้อไหน? เลือกลูกศรหนึ่งเส้นบนแผนผัง แล้วชี้บรรทัด push/pop ที่ตรงกันในโค้ดของคุณ
@@ -45,7 +45,7 @@ log แสดงให้เห็นว่าเปิดเข้าและ�
 
 Name: Takdanai Niyomsap
 Student ID: 67122382
-Repo link: 
+Repo link: https://github.com/premmybabyloveyou/Coe67-332/tree/main/lab04_navigation
 
 ## Q1 · Story to code
 Which story does each screen and arrow meet? Pick one arrow on your map and point at the matching push/pop line in your code.
